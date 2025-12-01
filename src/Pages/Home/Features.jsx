@@ -6,6 +6,8 @@ import safeDelivery from '../../assets/safe-delivery.png';
 const Features = () => {
     return (
         <div className='py-25'>
+
+        <div className='py-25 border-dashed border-y border-accent'>
             <div className='flex justify-center  rounded-2xl items-center p-6 gap-6 bg-[#ffffffe1] m-5'>
                 <img src={liveTracking} alt="" />
                 <div className='border-dashed border-l border-accent *:p-2 pl-6'>
@@ -27,6 +29,7 @@ const Features = () => {
                     <p className='text-[16px]/[26px] text-accent'>Our dedicated support team is available around the clock to assist you with any questions, updates, or delivery concerns—anytime you need us.</p>
                 </div>
             </div>
+        </div>
         </div>
     );
 };
