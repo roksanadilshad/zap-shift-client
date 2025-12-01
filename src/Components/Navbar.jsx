@@ -1,6 +1,18 @@
 import React from 'react';
+import Logo from './Logo';
+import { NavLink } from 'react-router';
+import { FaArrowAltCircleRight, FaArrowRight } from 'react-icons/fa';
+import { IoMdArrowUp } from 'react-icons/io';
 
 const Navbar = () => {
+    const links = <>
+    <li><NavLink to='/'>Services</NavLink> </li>
+    <li><NavLink to='/'>Coverage</NavLink> </li>
+    <li><NavLink to='/'>About Us</NavLink> </li>
+    <li><NavLink to='/'>Pricing</NavLink> </li>
+    <li><NavLink to='/'>Be a Rider</NavLink> </li>
+    </>
+    
     return (
         <div>
             <div className="navbar bg-base-100 shadow-sm">
@@ -12,36 +24,22 @@ const Navbar = () => {
       <ul
         tabIndex="-1"
         className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
-        <li><a>Item 1</a></li>
-        <li>
-          <a>Parent</a>
-          <ul className="p-2">
-            <li><a>Submenu 1</a></li>
-            <li><a>Submenu 2</a></li>
-          </ul>
-        </li>
-        <li><a>Item 3</a></li>
+        {links}
       </ul>
     </div>
-    <a className="btn btn-ghost text-xl">daisyUI</a>
+    <a className="btn btn-ghost text-xl"><Logo></Logo></a>
   </div>
   <div className="navbar-center hidden lg:flex">
     <ul className="menu menu-horizontal px-1">
-      <li><a>Item 1</a></li>
-      <li>
-        <details>
-          <summary>Parent</summary>
-          <ul className="p-2 bg-base-100 w-40 z-1">
-            <li><a>Submenu 1</a></li>
-            <li><a>Submenu 2</a></li>
-          </ul>z
-        </details>
-      </li>
-      <li><a>Item 3</a></li>
+     {links}
     </ul>
   </div>
-  <div className="navbar-end">
-    <a className="btn">Button</a>
+  <div className="navbar-end gap-4">
+    <a className="btn">Sign In</a>
+    <div className='flex items-center '>
+    <a className="btn btn-primary text-black">Be a rider</a>
+    <IoMdArrowUp className='rotate-46  p-1 bg-black text-primary rounded-full text-4xl'></IoMdArrowUp>
+    </div>
   </div>
 </div>
         </div>
